@@ -1,0 +1,56 @@
+{
+  "name": "dsh-plugin-panoramic-room",
+  "version": "0.1.0",
+  "description": "Ships the panoramic-room skill as a DSH runtime skill: fixed-view 360° web rooms built from panoramas, four directional images or Three.js scenes, with drag-to-look navigation, room staging, CSS3D exhibits, hotspots and window lighting.",
+  "license": "MIT",
+  "author": "continuing2022",
+  "type": "module",
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "icon.svg",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "skill",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.0-0 <0.3.0-0 || >=0.2.2-rc.0 <0.3.0"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skill",
+    "panorama",
+    "panoramic",
+    "360",
+    "three.js",
+    "webgl",
+    "css3d",
+    "hotspots"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/continuing2022/dsh-plugin-panoramic-room.git"
+  },
+  "homepage": "https://github.com/continuing2022/dsh-plugin-panoramic-room#readme",
+  "bugs": {
+    "url": "https://github.com/continuing2022/dsh-plugin-panoramic-room/issues"
+  }
+}

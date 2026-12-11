@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "全景房间",
+    "description": "内置 panoramic-room skill：用全景图、四向图或 Three.js 场景搭建固定视点的 360° 网页房间，涵盖拖动环看、室内布景、CSS3D 展陈、热点与窗口采光。",
+    "detail": "docs/DETAIL.md"
+  }
+}

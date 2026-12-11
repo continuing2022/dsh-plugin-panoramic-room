@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Panoramic room",
+    "description": "Ships the panoramic-room skill: fixed-view 360° web rooms from panoramas, four directional images or Three.js scenes, covering drag-to-look navigation, room staging, CSS3D exhibits, hotspots and window lighting.",
+    "detail": "docs/DETAIL.md"
+  }
+}
