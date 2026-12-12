@@ -7,8 +7,8 @@ dragging, camera stays put.
 Distributed as a DSH bundle so any profile can install it as a plugin, instead
 of cloning a skills repository and copying a folder into `~/.agents/skills/`.
 
-```
-dsh plugin --profile <profile> add github:continuing2022/dsh-plugin-panoramic-room
+```bash
+dsh plugin --profile <profile> add dsh-plugin-panoramic-room@0.1.0
 ```
 
 Then restart nothing: the skill shows up in the model's skill catalog as
@@ -30,16 +30,24 @@ catalog only carries its name and description.
 
 ## Install
 
-### From GitHub (git spec)
+### From npm (recommended)
+
+[`dsh-plugin-panoramic-room@0.1.0`](https://www.npmjs.com/package/dsh-plugin-panoramic-room/v/0.1.0)
+is available on the public npm registry. Replace `<profile>` with your DeepSeek
+Harness profile name.
 
 ```bash
-dsh plugin --profile <profile> add github:continuing2022/dsh-plugin-panoramic-room
+dsh plugin --profile <profile> add dsh-plugin-panoramic-room@0.1.0
 ```
 
-Pin a commit for reproducible profiles:
+Install, skill registration, and removal were verified with DeepSeek Harness
+`0.2.2-rc.5` on Linux using the public npm registry. If your configured registry
+mirror does not list this version yet, use the pinned GitHub install below.
+
+### From GitHub (pinned fallback)
 
 ```bash
-dsh plugin --profile <profile> add github:continuing2022/dsh-plugin-panoramic-room#<sha>
+dsh plugin --profile <profile> add github:continuing2022/dsh-plugin-panoramic-room#a9992a624f1d3041712e87f9256091f56cd2ab14
 ```
 
 ### From a local checkout
@@ -48,12 +56,6 @@ dsh plugin --profile <profile> add github:continuing2022/dsh-plugin-panoramic-ro
 git clone https://github.com/continuing2022/dsh-plugin-panoramic-room.git
 dsh plugin --profile <profile> add ./dsh-plugin-panoramic-room
 ```
-
-### From npm
-
-Not published yet. Once it is, `dsh plugin --profile <profile> add
-dsh-plugin-panoramic-room` works; new versions can take up to a day to become
-installable through the package mirror.
 
 ## Remove
 
